@@ -1,0 +1,13 @@
+{
+  "name": "Tether USD",
+  "symbol": "USDT",
+  "type": "TRC20",
+  "decimals": 6,
+  "address": "TTVxLzSUyNLQVgvjbonLvzWkTCRgkQMDP9",
+  "description": "An independent TRC20 token on TRON. Standard TRC-20 functions. Not issued or backed by Tether Holdings Ltd.",
+  "logo": "logo.png",
+  "links": {
+    "website": "https://tetherusdt.info",
+    "explorer": "https://tronscan.org/#/contract/TTVxLzSUyNLQVgvjbonLvzWkTCRgkQMDP9"
+  }
+}
