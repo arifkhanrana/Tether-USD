@@ -1,0 +1,16 @@
+{
+  "name": "Tether USD",
+  "logoURI": "https://yourdomain.com/usdt-logo.png",
+  "timestamp": "2025-01-01T00:00:00.000Z",
+  "tokens": [
+    {
+      "chainId": 72812242,
+      "address": "TCrofUB69ESyen2ta1bRFrrNAEfadLKasU",
+      "symbol": "USDT",
+      "name": "Tether USD",
+      "decimals": 6,
+      "logoURI": "https://yourdomain.com/usdt-logo.png"
+    }
+  ],
+  "version": { "major": 1, "minor": 0, "patch": 0 }
+}
