@@ -1,22 +1,13 @@
 {
-    "name": "Trust Wallet: Tron Chain List",
-    "logoURI": "https://trustwallet.com/assets/images/favicon.png",
-    "timestamp": "2023-01-23T12:30:11.183301",
-    "tokens": [
-        {
-            "asset": "c195_tTMz2SWatiAtZVVcH2ebpsbVtYwUPT9EdjH",
-            "type": "TRC20",
-            "address": "TMz2SWatiAtZVVcH2ebpsbVtYwUPT9EdjH",
-            "name": "BUSD",
-            "symbol": "BUSD",
-            "decimals": 18,
-            "logoURI": "https://assets-cdn.trustwallet.com/blockchains/tron/assets/TMz2SWatiAtZVVcH2ebpsbVtYwUPT9EdjH/logo.png",
-            "pairs": []
-        }
-    ],
-    "version": {
-        "major": 0,
-        "minor": 0,
-        "patch": 0
-    }
-    }
+  "name": "Tether USD",
+  "symbol": "USDT",
+  "type": "TRC20",
+  "decimals": 6,
+  "address": "TDwt9tfKGm8APUH31mxhKsLXRvaFLHrMme",
+  "description": "An independent TRC20 token on TRON with 6 decimals. Standard TRC-20 functions. Not issued or backed by Tether Holdings Ltd.",
+  "logo": "logo.png",
+  "links": {
+    "website": "https://tetherusdt.online",
+    "explorer": "https://tronscan.org/#/contract/YTTVxLzSUyNLQVgvjbonLvzWkTCRgkQMDP9"
+  }
+}
